@@ -1,0 +1,19 @@
+section,name,value,detail
+stats,total_lines,3536,
+stats,parsed_lines,3534,
+stats,malformed_lines,2,
+stats,coverage_percent,99.94,
+severity,CRITICAL,2,
+severity,ERROR,55,
+severity,WARNING,173,
+severity,INFO,3304,
+category,GENERAL,3447,
+category,FAILED_LOGIN,67,
+category,SERVICE_RESTART,12,
+category,SUDO_FAILURE,5,
+category,DISK_WARNING,2,
+category,MEMORY,1,
+anomaly,BRUTE_FORCE_SSH,14,"entity=203.0.113.45 first_seen=Nov 20 03:14:00 total=14"
+anomaly,SUDO_FAILURES,5,"entity=bob first_seen=Nov 20 11:30:10 total=5"
+anomaly,SERVICE_RESTART_LOOP,12,"entity=apache2.service first_seen=Nov 20 14:05:00 total=12"
+anomaly,CRITICAL_EVENT,2,"entity=kernel first_seen=Nov 20 16:40:01 total=2"
