@@ -8,7 +8,7 @@ collect_logs() {
     for src in "$@"; do
         if [ "$src" = "journalctl" ]; then
             if command -v journalctl >/dev/null 2>&1; then
-                journalctl --no-pager -o short 2>/dev/null
+                journalctl --no-pager -o short --since "24 hours ago" 2>/dev/null
                 count=$((count + 1))
             else
                 echo "WARN: journalctl not available, skipping" >&2
