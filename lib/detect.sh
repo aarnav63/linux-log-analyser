@@ -21,6 +21,8 @@ detect_anomalies() {
     # Sliding window counter. Records arrive in time order, so for every
     # key we keep the list of event times and advance a "head" pointer past
     # the events that fell out of the window.
+
+    
     function check(type, ent, epoch, ts, thr, w,    key) {
         key = type SUBSEP ent
         if (!(key in total)) { order[++nkeys] = key; typ[key] = type; who[key] = ent; head[key] = 1 }
